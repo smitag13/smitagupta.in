@@ -1,5 +1,6 @@
 const PHOTOS = [
   { src: "smita-field-hero.png", alt: "Smita Gupta working with people in the field", caption: "First users of AI chatbots in early 2023. Training visit to Mewat, Haryana." },
+  { src: "gallery-gujarat-high-court-jhana.jpg", alt: "Group portrait with the jhana team at the Gujarat High Court", caption: "Presenting at the Gujarat High Court with jhana team", mobileFit: "contain" },
   { src: "gallery-extra-01.jpg", alt: "Smita Gupta gallery photo 1", caption: "Kochi 2022. Organised an AI + Justice Hackathon. Photo with sitting judges of the High Court of Kerala." },
   { src: "gallery-extra-02.jpg", alt: "Smita Gupta gallery photo 2", caption: "Presented Jugalbandi to former PM Sheikh Hasina of Bangladesh at the G20 Summit." },
   { src: "gallery-extra-03.jpg", alt: "Smita Gupta gallery photo 3", caption: "OpenNyAI Maker Residency on Grievance Redressal in collaboration with the Government of India, World Bank, and social-sector organisations." },
@@ -70,8 +71,10 @@ function renderGallery() {
   document.getElementById("main-photo").src = photo.src;
   document.getElementById("main-photo").alt = photo.alt;
   document.getElementById("main-caption").textContent = photo.caption;
-  document.getElementById("mobile-photo").src = photo.src;
-  document.getElementById("mobile-photo").alt = photo.alt;
+  const mobilePhoto = document.getElementById("mobile-photo");
+  mobilePhoto.src = photo.src;
+  mobilePhoto.alt = photo.alt;
+  mobilePhoto.style.objectFit = photo.mobileFit || "";
   document.getElementById("mobile-caption").textContent = photo.caption;
 
   const thumbs = document.getElementById("thumbs");
