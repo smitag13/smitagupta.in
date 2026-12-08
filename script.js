@@ -27,24 +27,22 @@ const WORK_ITEMS = [
 ];
 
 const ENTRIES = [
-  { tag: "Article", text: "Sachin Malhan, Varun Hemachandran & Smita Gupta (2025), 'How AI is Transforming Access to Justice in India', NLSIR Online.", type: "writing", href: "https://forum.nls.ac.in/nlsir-online-blog/how-ai-is-transforming-access-to-justice-in-india/" },
-  { tag: "Chapter", text: "Contributed a chapter to 'Technological Innovations in Law' - a book organised by Judge Anderson de Paiva Gabriel of the Court of Justice of Rio de Janeiro, Brazil.", type: "writing", href: "https://www.linkedin.com/posts/smita-gupta13_responsible-ugcPost-7205962993363300352-t8m2/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
-  { tag: "Training", text: "Trained judges from across India, Bhutan, Maldives, Nepal and Sri Lanka on AI DPGs and DPIs in Judiciary, in collaboration with UNESCO and CCG NLUD.", type: "talks", href: "https://www.linkedin.com/posts/smita-gupta13_i-am-rejuvenated-after-todays-session-and-ugcPost-7259951203831160832-1lo7/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
-  { tag: "Essay", text: "H Baruchel & S Gupta, 'Why We Need More Social Entrepreneurs Shaping AI', Ashoka Medium, 2024.", type: "writing", href: "https://medium.com/change-maker/why-we-need-more-social-entrepreneurs-shaping-ai-d50a330fd3eb" },
-  { tag: "Guest lecture", text: "Delivered a guest lecture to LLB and LLM students at the National Law School of India University, Bengaluru, as part of an elective course on \"AI, Ethics & Law\".", type: "talks" },
-  { tag: "Training", text: "Conducted a training session on Leveraging AI for Justice for 200+ Indian Administrative Service officers, 2023.", type: "talks", href: "https://www.linkedin.com/posts/smita-gupta13_excited-to-share-that-i-had-the-distinct-ugcPost-7129378696943050752-1arf/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
-  { tag: "Presentation", text: "Presented Jugalbandi at the G20 Summit, September 2023, to heads of state, foreign and Indian ministerial delegates, and 50+ foreign and Indian media houses.", type: "talks" },
-  { tag: "Essay", text: "S Gupta, S Karn (2022), \"Open AI for Justice\", Digital Debates: Observer Research Foundation CyFy Journal.", type: "writing", href: "https://www.orfonline.org/public/uploads/posts/pdf/20230424101500.pdf" },
-  { tag: "Research", text: "P Kalamkar, S Gupta et al. (2022), \"Named Entity Recognition in Indian Court Judgments\".", type: "writing", href: "https://arxiv.org/abs/2211.03442" },
-  { tag: "Conference", text: "Tiwari, S Gupta et al. (2022), \"Corpus for Automatic Structuring of Legal Documents\", LREC Conference.", type: "writing", href: "https://arxiv.org/abs/2201.13125" },
-  { tag: "Article", text: "Rangin Tripathy, Smita Gupta, et al. (2022), \"Who Gets to be a High Court Chief Justice in India?\", Scroll.in.", type: "writing", href: "https://scroll.in/article/1033443/who-gets-to-be-a-high-court-chief-justice-in-india" },
-  { tag: "Conference", text: "Presented at the 3rd Artificial Intelligence for Information Accessibility Conference, hosted by UNESCO, 2022.", type: "talks", href: "https://www.linkedin.com/posts/smita-gupta13_ai-law-digitalpublicgoods-share-6980833030223384576-TqKa/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
+  { tag: "Article", title: "How AI is Transforming Access to Justice in India", detail: "NLSIR Online · 2025 · with Sachin Malhan and Varun Hemachandran", type: "writing", href: "https://forum.nls.ac.in/nlsir-online-blog/how-ai-is-transforming-access-to-justice-in-india/" },
+  { tag: "Chapter", title: "Technological Innovations in Law", detail: "Book chapter · Edited by Judge Anderson de Paiva Gabriel", type: "writing", href: "https://www.linkedin.com/posts/smita-gupta13_responsible-ugcPost-7205962993363300352-t8m2/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
+  { tag: "Training", title: "Workshop on AI and the Rule of Law", detail: "UNESCO and Centre for Communication Governance, NLU Delhi · Regional judicial workshop · 2024", type: "talks", href: "https://ccgdelhi.org/event/workshop-on-ai-and-the-rule-of-law" },
+  { tag: "Essay", title: "Why We Need More Social Entrepreneurs Shaping AI", detail: "Ashoka on Medium · 2024 · with H. Baruchel", type: "writing", href: "https://medium.com/change-maker/why-we-need-more-social-entrepreneurs-shaping-ai-d50a330fd3eb" },
+  { tag: "Guest lecture", title: "AI, Ethics & Law", detail: "Guest lecture for law students at NLSIU, Bengaluru", type: "talks" },
+  { tag: "Training", title: "Leveraging AI for Justice", detail: "Training for 200+ Indian Administrative Service officers · 2023", type: "talks", href: "https://www.linkedin.com/posts/smita-gupta13_excited-to-share-that-i-had-the-distinct-ugcPost-7129378696943050752-1arf/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
+  { tag: "Presentation", title: "Jugalbandi at the G20 Summit", detail: "Presented to government delegations and media · 2023", type: "talks" },
+  { tag: "Essay", title: "Open AI for Justice", detail: "Observer Research Foundation, Digital Debates · 2022 · Sachin Malhan, Smita Gupta and Saurabh Karn", type: "writing", href: "https://www.orfonline.org/research/digital-debates-cyfy-journal-2022" },
+  { tag: "Research", title: "Named Entity Recognition in Indian Court Judgments", detail: "Research paper · 2022 · with P. Kalamkar and colleagues", type: "writing", href: "https://arxiv.org/abs/2211.03442" },
+  { tag: "Conference", title: "Corpus for Automatic Structuring of Legal Documents", detail: "LREC · 2022 · Prathamesh Kalamkar et al.", type: "writing", href: "https://aclanthology.org/2022.lrec-1.470/" },
+  { tag: "Article", title: "Who Gets to be a High Court Chief Justice in India?", detail: "Scroll.in · 2022 · with Rangin Tripathy and colleagues", type: "writing", href: "https://scroll.in/article/1033443/who-gets-to-be-a-high-court-chief-justice-in-india" },
+  { tag: "Conference", title: "AI for Information Accessibility", detail: "UNESCO’s 3rd Artificial Intelligence for Information Accessibility Conference · 2022", type: "talks", href: "https://www.linkedin.com/posts/smita-gupta13_ai-law-digitalpublicgoods-share-6980833030223384576-TqKa/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
   { tag: "Forum", text: "Represented India at the QUAD Critical and Emerging Technologies Forum, Japan, August 2024.", type: "recognition" },
   { tag: "Network", text: "Ambassador of the Global Acceptance Network / Ayra, 2024-present.", type: "recognition" },
   { tag: "Agamishaala", text: "Selected as the youngest participant at Agamishaala 2022, a justice leadership program with former judges, bureaucrats, professors, lawyers, and entrepreneurs.", type: "recognition" },
 ];
-
-const WRITING_LABELS = { writing: "Writing", talks: "Talks & Training", recognition: "Recognition" };
 
 let activeIndex = 0;
 let hoverLocked = false;
@@ -99,20 +97,39 @@ function prevPhoto() { activeIndex = (activeIndex - 1 + PHOTOS.length) % PHOTOS.
 
 function renderWriting() {
   const list = document.getElementById("writing-list");
-  list.innerHTML = ["writing", "talks", "recognition"].map(type => `
-    <details class="writing-row" name="writing-categories">
-      <summary>${WRITING_LABELS[type]}</summary>
+  const renderEntry = entry => `
+    <li class="portfolio-index-entry">
+      <span class="portfolio-index-tag">${entry.tag}</span>
+      <div class="portfolio-index-title">${entry.href ? `<a href="${entry.href}" target="_blank" rel="noopener">${entry.title}<span class="sr-only"> (opens in a new tab)</span></a>` : entry.title}</div>
+      <p>${entry.detail}</p>
+    </li>
+  `;
+  const renderColumn = (kind, label, moreLabel) => {
+    const entries = ENTRIES.filter(entry => entry.type === kind);
+    return `
+      <section class="portfolio-index-column" aria-labelledby="portfolio-${kind}-title">
+        <h3 id="portfolio-${kind}-title">${label}</h3>
+        <ul class="portfolio-index-list">${entries.slice(0, 2).map(renderEntry).join("")}</ul>
+        <details class="portfolio-index-more">
+          <summary>${moreLabel} <span class="portfolio-index-icon" aria-hidden="true"></span></summary>
+          <ul class="portfolio-index-list">${entries.slice(2).map(renderEntry).join("")}</ul>
+          ${kind === "writing" ? `<a class="portfolio-medium" href="https://medium.com/@guptasmita13" target="_blank" rel="noopener">Read my blog on Medium <span class="sr-only">(opens in a new tab)</span></a>` : ""}
+        </details>
+      </section>
+    `;
+  };
+  list.innerHTML = `
+    <div class="portfolio-index">
+      ${renderColumn("writing", "Writing", "More writing")}
+      ${renderColumn("talks", "Talks &amp; training", "More talks &amp; training")}
+    </div>
+    <details class="writing-row portfolio-recognition">
+      <summary>Recognition <span class="portfolio-index-icon" aria-hidden="true"></span></summary>
       <div class="writing-content">
-        ${type === "writing" ? '<a class="medium-blog" href="https://medium.com/@guptasmita13" target="_blank" rel="noopener">Read my blog on Medium</a>' : ""}
-        ${ENTRIES.filter(entry => entry.type === type).map(entry => `
-          <div class="entry">
-            <span class="tag">${entry.tag} — </span>
-            ${entry.href ? `<a href="${entry.href}" target="_blank" rel="noopener">${entry.text}</a>` : entry.text}
-          </div>
-        `).join("")}
+        ${ENTRIES.filter(entry => entry.type === "recognition").map(entry => `<div class="entry"><span class="tag">${entry.tag}</span> ${entry.text}</div>`).join("")}
       </div>
     </details>
-  `).join("");
+  `;
 }
 
 document.getElementById("menu-toggle").addEventListener("click", () => {
