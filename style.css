@@ -151,8 +151,8 @@ section { position: relative; margin-top: clamp(0.7rem, 1.6vw, 1.35rem); }
 .portfolio-index-entry { padding: .78rem 0 .92rem; border-top: 1px solid rgba(7,58,134,.16); overflow-wrap: anywhere; }
 .portfolio-index-tag { font-size: .67rem; font-weight: 800; letter-spacing: .05em; color: #073a86; text-transform: uppercase; }
 .portfolio-index-title { font: 500 clamp(1.06rem,1.55vw,1.25rem)/1.32 'Playfair Display',Georgia,serif; margin-top: .15rem; }
-.portfolio-index-title a { color: inherit; text-decoration-color: rgba(7,58,134,.45); text-underline-offset: .16em; }
-.portfolio-index-title a:hover { color: #073a86; }
+.portfolio-index-title a { color: #073a86; text-decoration: none; }
+.portfolio-index-title a:hover { color: #052a63; }
 .portfolio-index-entry p { margin: .28rem 0 0; color: #514c47; font-size: .86rem; line-height: 1.5; }
 .portfolio-index-more > summary, .writing-row.portfolio-recognition > summary { color: #073a86; display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 44px; padding: .45rem 0; cursor: pointer; list-style: none; border-top: 1px solid rgba(7,58,134,.18); font-size: .86rem; font-weight: 650; }
 .portfolio-index-more > summary::-webkit-details-marker { display:none; }
