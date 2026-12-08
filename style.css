@@ -107,13 +107,18 @@ section { position: relative; margin-top: clamp(0.7rem, 1.6vw, 1.35rem); }
 #thumbs button img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 #gallery-mobile { display: none; position: relative; width: 100%; aspect-ratio: 3/4; background: #040404; overflow: hidden; box-shadow: 0 0 0 1rem rgba(255,250,244,0.76); }
-#gallery-mobile .dots { position: absolute; top: 0.7rem; left: 0.7rem; right: 0.7rem; display: flex; gap: 0.3rem; z-index: 3; }
-#gallery-mobile .dots div { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,250,244,0.35); }
-#gallery-mobile .dots div.active { background: #fffaf4; }
+#gallery-mobile .photo-count {
+  position: absolute; top: 0.75rem; right: 0.75rem; z-index: 3;
+  padding: 0.24rem 0.65rem; border-radius: 999px; background: rgba(4,4,4,0.78);
+  color: #fffaf4; font-size: 0.8rem; font-variant-numeric: tabular-nums;
+}
 #gallery-mobile img { width: 100%; height: 100%; object-fit: cover; display: block; }
 #gallery-mobile .shade { position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,0) 55%, rgba(0,0,0,0.82) 100%); }
-#gallery-mobile .tap-zone { position: absolute; top: 0; bottom: 0; width: 35%; border: 0; background: transparent; }
-#gallery-mobile .tap-zone.prev { left: 0; } #gallery-mobile .tap-zone.next { right: 0; }
+#gallery-mobile .photo-nav-btn {
+  z-index: 3; width: 2.875rem; height: 2.875rem; border-radius: 50%;
+  background: rgba(4,4,4,0.75); font-size: 1.9rem;
+}
+#gallery-mobile .photo-nav-btn:focus-visible { outline: 2px solid #fffaf4; outline-offset: 2px; }
 #gallery-mobile .caption { position: absolute; left: 1.1rem; right: 1.1rem; bottom: 1.1rem; margin: 0; color: #fffaf4; font-size: 0.92rem; line-height: 1.45; z-index: 2; }
 
 #featured { padding: clamp(2.5rem, 4.8vw, 4.1rem) 0; }
@@ -186,9 +191,18 @@ details[open] > summary .portfolio-index-icon::before { content: "−"; }
 
 @media (max-width: 840px) {
   nav#desktop-nav { display: none; }
-  #menu-toggle { display: flex; }
+  #menu-toggle { display: flex; width: 2.75rem; height: 2.75rem; }
+  #mobile-nav { top: 4.7rem; max-height: calc(100dvh - 4.7rem); overflow-y: auto; }
+  main > section[id] { scroll-margin-top: 5.25rem; }
   #about { grid-template-columns: 1fr; padding: 1.8rem 0 1.2rem; }
+  #focus-areas { flex-wrap: wrap; gap: 0.5rem; min-width: 0; overflow-x: visible; }
+  #focus-areas span.item {
+    white-space: normal; padding: 0.22rem 0.6rem;
+    border: 1px solid rgba(7,58,134,0.23); border-radius: 999px; font-size: 0.9rem;
+  }
+  #focus-areas span.sep { display: none; }
   #gallery-desktop { display: none; }
   #gallery-mobile { display: block; }
   #contact { padding-left: 1rem; padding-right: 1rem; }
+  #contact-form input, #contact-form textarea { font-size: 1rem; }
 }

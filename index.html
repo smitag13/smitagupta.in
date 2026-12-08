@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=contact-consulting-1">
+<link rel="stylesheet" href="style.css?v=mobile-layout-1">
 </head>
 <body>
 
@@ -20,7 +20,7 @@
     <a href="#writing">Writing</a>
     <a href="#contact">Contact</a>
   </nav>
-  <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+  <button id="menu-toggle" aria-label="Toggle menu" aria-controls="mobile-nav" aria-expanded="false">
     <span class="bars"><span class="top"></span><span class="bottom"></span></span>
   </button>
 </header>
@@ -78,11 +78,11 @@
     </div>
 
     <div id="gallery-mobile">
-      <div class="dots" id="mobile-dots"></div>
+      <span id="mobile-photo-count" class="photo-count" role="status"></span>
       <img id="mobile-photo" src="" alt="">
       <div class="shade"></div>
-      <button type="button" class="tap-zone prev" aria-label="Previous photo"></button>
-      <button type="button" class="tap-zone next" aria-label="Next photo"></button>
+      <button type="button" class="photo-nav-btn prev" aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+      <button type="button" class="photo-nav-btn next" aria-label="Next photo"><span aria-hidden="true">›</span></button>
       <p class="caption" id="mobile-caption"></p>
     </div>
   </section>
@@ -271,6 +271,6 @@
 
 </main>
 
-<script src="script.js?v=nlsiu-lecture-2025"></script>
+<script src="script.js?v=mobile-layout-1"></script>
 </body>
 </html>

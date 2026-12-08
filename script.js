@@ -85,11 +85,7 @@ function renderGallery() {
   }
   thumbs.querySelectorAll("button").forEach((btn, i) => btn.classList.toggle("active", i === activeIndex));
 
-  const dots = document.getElementById("mobile-dots");
-  if (!dots.children.length) {
-    dots.innerHTML = PHOTOS.map(() => `<div></div>`).join("");
-  }
-  dots.querySelectorAll("div").forEach((d, i) => d.classList.toggle("active", i === activeIndex));
+  document.getElementById("mobile-photo-count").textContent = `Photo ${activeIndex + 1} of ${PHOTOS.length}`;
 }
 
 function nextPhoto() { activeIndex = (activeIndex + 1) % PHOTOS.length; renderGallery(); }
@@ -139,10 +135,11 @@ document.getElementById("menu-toggle").addEventListener("click", () => {
 });
 document.querySelectorAll("#mobile-nav a").forEach(a => a.addEventListener("click", () => {
   document.getElementById("mobile-nav").classList.remove("open");
+  document.getElementById("menu-toggle").setAttribute("aria-expanded", "false");
 }));
 
-document.querySelectorAll(".photo-nav-btn.prev, #gallery-mobile .tap-zone.prev").forEach(b => b.addEventListener("click", () => { prevPhoto(); hoverLocked = true; }));
-document.querySelectorAll(".photo-nav-btn.next, #gallery-mobile .tap-zone.next").forEach(b => b.addEventListener("click", () => { nextPhoto(); hoverLocked = true; }));
+document.querySelectorAll(".photo-nav-btn.prev").forEach(b => b.addEventListener("click", () => { prevPhoto(); hoverLocked = true; }));
+document.querySelectorAll(".photo-nav-btn.next").forEach(b => b.addEventListener("click", () => { nextPhoto(); hoverLocked = true; }));
 
 window.addEventListener("keydown", e => {
   if (e.key === "ArrowRight") { nextPhoto(); hoverLocked = true; }
