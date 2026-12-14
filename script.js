@@ -44,7 +44,7 @@ const ENTRIES = [
   { tag: "Article", title: "Who Gets to be a High Court Chief Justice in India?", detail: "Scroll.in · 2022 · with Rangin Tripathy and colleagues", type: "writing", href: "https://scroll.in/article/1033443/who-gets-to-be-a-high-court-chief-justice-in-india" },
   { tag: "Conference", title: "AI for Information Accessibility", detail: "UNESCO’s 3rd Artificial Intelligence for Information Accessibility Conference · 2022", type: "talks", href: "https://www.linkedin.com/posts/smita-gupta13_ai-law-digitalpublicgoods-share-6980833030223384576-TqKa/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB32lcYBvIvuyqMJnvCQ1T500lMiWFspdvY" },
   { tag: "Forum", text: "Represented India at the QUAD Critical and Emerging Technologies Forum, Japan, August 2024.", type: "recognition" },
-  { tag: "Network", text: "Ambassador of the Global Acceptance Network / Ayra, 2024-present.", type: "recognition" },
+  { tag: "Network", text: "Ambassador of the Global Acceptance Network / Ayra, 2024–2025.", type: "recognition" },
   { tag: "Agamishaala", text: "Selected as the youngest participant at Agamishaala 2022, a justice leadership program with former judges, bureaucrats, professors, lawyers, and entrepreneurs.", type: "recognition" },
 ];
 
